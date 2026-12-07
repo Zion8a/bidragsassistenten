@@ -36,4 +36,8 @@
 
 ## Ollama-kontroll 7 december 2026 kl. 15:03
 - Claude körde `ollama list` och `ollama ps` utan nya testfall. `qwen3.5:4b` (ID d8b0f5e9760c) och `qwen3.5:9b` (ID 6488c96fa5fa) finns installerade. `ollama ps` visade qwen3.5:4b laddad med 3,1 GB, 100 % CPU, kontext 4096 och llamacpp-runner. Ollama svarade vid kontrollen. Utskriften visar inte varför det tidigare `/chat`-anropet misslyckades; en för långsam generering är en hypotes.
-- Ett eventuellt nytt T01-försök görs med en ny råfil och betecknas som ett tekniskt omförsök utanför 36-radersbaslinjen. T01/omgång 2 förblir Blockerat. Fler fall körs först efter att omförsöket bedömts.
+- Ett eventuellt nytt T01-försök görs med en ny råfil och betecknas som ett tekniskt omförsök utanför 36-radersbaslinjen. T01/omgång 2 förblir Blockerat. Omförsöket T01-R2-X01 gav samma fel och dokumenteras separat. Fler fall körs först efter teknisk felsökning.
+
+## Tekniskt omförsök 7 december 2026 kl. 15:05–15:10
+- T01-R2-X01 kördes med samma fråga, app, port och modell som T01/omgång 2; ny råfil `agent-r2-T01-forsok2.csv`. Inget modellsvar, samma ordagranna appfel efter cirka 301 sekunder. Första råfilen bevarades enligt Claudes rapport. [Separat försök](../test/korningsprotokoll/2026-12-07-avvikande-forsok.md) innehåller tid, fråga och fel. Baslinjeraden T01/omgång 2 står kvar som Blockerat; inga nya rader i 36-radersprotokollet är körda.
+- Nästa tekniska kontroll är en neutral, kort generering direkt via Ollamas `/api/chat` med tydlig tidsgräns, utan bidragsfråga eller facit. Orsaken till appens två 300-sekundersfel är inte fastställd. Kör inte ytterligare bidragsfall före kontrollen.
