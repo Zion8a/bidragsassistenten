@@ -11,9 +11,9 @@ Omgång 2 styrs av en lokal kodagent (Codex eller Claude Code) som kör `agent_a
 3. Starta Ollama och dubbelklicka `app/Starta.cmd` **i den nya mappen**. Låt startfönstret vara öppet. Kopiera hela adressen som börjar `http://127.0.0.1:`; porten kan ändras vid varje start. Stäng den gamla appinstansen så du vet vilken version som testas.
 4. Öppna en PowerShell-terminal i projektets rotmapp. Byt ut `PORT` nedan mot siffrorna i startfönstret. Kör inte båda omgångarna samtidigt.
 
-## Omgång 2: Codex som lokal testoperatör
+## Omgång 2: lokal kodagent som testoperatör
 
-Använd en Codex-session som kör **på din Windows-dator** i projektmappen, exempelvis i VS Code. En molnsession når inte appens `127.0.0.1`. Claude Code på samma dator kan följa samma instruktion. Ge agenten denna uppgift:
+Johan använder Claude Code som kör **på Windows-datorn** i projektmappen. En molnsession når inte appens `127.0.0.1`. Den lokalt hämtade ZIP-filen kan fortfarande ha texten `Codex via appens /chat` i råfilens metodbeteckning; låt Claude ändra endast den strängen till `Claude Code via appens /chat` före första körningen. GitHubs aktuella skript är redan rättat. Ge agenten denna uppgift:
 
 > Läs projekt/STATUS.md, test/TESTBESKRIVNING.md och test/automation/README.md. Kör endast Ej kört-rader i omgång 2 med `test/automation/agent_api.py` mot den redan startade lokala appen och `qwen3.5:4b`. Börja med T01 och spara rådata i en ny fil. Kontrollera att exakt en fråga skickats, att svaret är ordagrant sparat och att facit inte ingick i anropet. Kör sedan återstående fall och hoppa över T01. Gör en föreslagen bedömning mot `app/Assistentunderlag.txt` rad för rad, med möjlig följd för föreningen. Bevara blockerade försök och skilj tekniska fel från regelavvikelser. Ändra inte app, regler eller frågetexter. Visa mig evidens och bedömning innan huvudprotokollet ändras.
 
