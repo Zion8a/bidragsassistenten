@@ -50,7 +50,7 @@ def main():
                     error = f"HTTP {exc.code}"
             except (URLError, TimeoutError, ConnectionError, KeyError, ValueError) as exc:
                 error = str(exc)
-            save(handle, writer, case, "Codex via appens /chat", args.model, answer=answer,
+            save(handle, writer, case, "Claude Code via appens /chat", args.model, answer=answer,
                  error=error, status="Svar finns – bedöm manuellt" if answer else "Blockerat – granska feltext",
                  version="Python urllib (standardbiblioteket)")
             print(f"{case['Fall']}: {'svar sparat' if answer else 'tekniskt fel sparat'}", flush=True)
