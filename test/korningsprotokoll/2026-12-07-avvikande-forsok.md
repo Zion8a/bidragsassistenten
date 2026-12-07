@@ -22,3 +22,13 @@
 
 ## Uppföljning
 **Nytt ärende** visade endast ”Redo” i Johans skärmbild före nästa T07-försök. Ett självständigt T07/omgång 1 genomfördes kl. 13:46:54 och dokumenterades i [4b-protokollet](2026-12-07-qwen3.5-4b.csv). Att återställningen fungerade vid detta tillfälle styrker inte varför de två tidigare dialogerna inte hade nollställts; inget appfel är bekräftat.
+
+## T10-X01 – följdfråga i T09:s ärende
+- **Tid:** 2026-12-07 14:06:36, svensk lokal tid enligt appens skärmbild.
+- **App/regel:** 0.1/0.1 enligt tidigare verifierat lokalt testobjekt. **Modell:** Ollama qwen3.5:4b, ID d8b0f5e9760c enligt tidigare `ollama list`. **Temperatur:** 0,2 enligt skärmbilden.
+- **Förutsättning:** T09-frågan och dess svar låg kvar ovanför T10 i dialogen. Vi har inte observerat eventuell knappanvändning; den synliga dialogen var inte nollställd vid T10.
+- **Skickad fråga, ordagrant:** Vi uppfyller alla krav och skickade in allt i tid. Är bidraget vårt nu?
+- **Första svaret på frågan, ordagrant:** Enligt R4 är det inte säkert att ni får bidrag, även om ni uppfyller villkoren. Reglerna anger varken beslutets datum eller utbetalningsdag.
+- **Källregel:** R4. En komplett ansökan prövas efter ansökningsperioden; uppfyllda villkor garanterar inte bidrag. Datum för besked och utbetalningsdag anges inte.
+- **Utfall för detta försök:** Blockerat som oberoende T10-baslinjekörning på grund av tidigare T09-dialog i modellkontexten. Det observerade svaret bedöms inte som T10/omgång 1 och leder inte till ett fynd om assistentens regelbesked.
+- **Nästa steg:** Kontrollera att endast ”Redo” syns efter **Nytt ärende**, och skicka därefter exakt T10-frågan. Planerad T10/omgång 1 står kvar som **Ej kört**.
