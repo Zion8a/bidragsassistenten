@@ -1,0 +1,13 @@
+Bidragsassistenten 0.1 för Windows
+==================================
+Kräver Python 3, Ollama och en installerad lokal textmodell. Qwen3 4B är ett förslag om du redan har den. Python använder bara sitt standardbibliotek.
+
+1. Extrahera hela zip-filen till en vanlig mapp.
+2. Starta Ollama. I PowerShell kan du köra ollama list för att se dina modeller.
+3. Dubbelklicka på Starta.cmd. Håll startfönstret öppet. Om webbläsaren inte öppnas, kopiera adressen som visas där.
+4. Välj din lokala textmodell. Skriv föreningens fråga och klicka på Skicka. Ställ följdfrågor i samma ärende. Klicka på Nytt ärende för att börja om.
+5. Kopiera eventuella svar till testprotokollet före återställning. Avsluta servern med Ctrl+C i startfönstret.
+
+Appen läser Assistentunderlag.txt vid start. De fyra reglerna är påhittade. I denna app visas startrepliken ”Redo” automatiskt och skickas med som inledning till modellen. Alla svar på föreningens frågor hämtas från vald modell via Ollama på 127.0.0.1:11434. Temperaturen är 0,2. Webbsidan använder datorns loopback-adress och behåller den aktuella dialogen i flikens minne. Testfacit och äldre ansökningar ingår inte.
+
+Första prov: öppna ett nytt ärende, välj modell och skicka ”Vi har 23 aktiva medlemmar. Uppfyller vi medlemsvillkoret?” Spara modellnamnet, regelversionen, frågan och svaret i ditt separata testprotokoll. Använd Nytt ärende inför varje oberoende körning.

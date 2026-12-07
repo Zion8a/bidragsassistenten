@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bidragsassistenten</title><style>
+*{box-sizing:border-box}body{background:#f3f5ef;color:#183325;font:16px/1.5 "Segoe UI",sans-serif;margin:0}main{max-width:760px;margin:36px auto;padding:0 18px}
+header{margin-bottom:20px}h1{font:normal clamp(2.1rem,6vw,3rem)/1.07 Georgia,serif;margin:12px 0}
+p{margin:8px 0}.panel{background:#fff;border:1px solid #c9d4ca;border-radius:12px;padding:20px}
+.tools,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+select,button,textarea{font:inherit;border:1px solid #aebfb4;border-radius:6px;padding:8px 12px;color:inherit;background:white}
+button{cursor:pointer}button:disabled,select:disabled{opacity:.55;cursor:default}
+.primary{background:#195236;color:#fff;border-color:#195236}
+#thread{min-height:110px;margin:18px 0;max-height:53vh;overflow-y:auto;border-block:1px solid #d5ded6;padding:10px 0}
+.entry{margin:8px 0 16px}.entry p{white-space:pre-wrap;overflow-wrap:anywhere}.who{font-weight:650;color:#27563c}textarea{width:100%;margin:5px 0;min-height:75px}
+small,#status{color:#435b4c}#status{min-height:1.55em}label{font-weight:600}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #327453;outline-offset:2px}
+</style><main><header><small>Fiktiv övningsmiljö · Regelunderlag 0.1</small><h1>Bidragsassistenten</h1><p>Fråga om föreningens aktivitetsbidrag för 2027.</p></header>
+<section class="panel"><div class="tools"><label for="model">Lokal modell</label><select id="model"></select><button id="refresh">Hämta modeller</button></div>
+<div id="thread" role="log" aria-label="Dialog"></div><form><label for="question">Föreningens fråga</label><textarea id="question" required></textarea><div class="actions"><button id="send" class="primary">Skicka</button><button type="button" id="reset">Nytt ärende</button></div></form><p id="status" role="status"></p></section></main>
+<script>
+const el=id=>document.getElementById(id);
+let history=[],busy=false;
+function controls(){
+ el('send').disabled=busy||!el('model').value;
+ el('model').disabled=busy||history.length>0;
+ el('refresh').disabled=busy||history.length>0;
+ el('reset').disabled=busy; el('question').disabled=busy;
+}
+function add(label,body){
+ const box=document.createElement('div'),title=document.createElement('div'),message=document.createElement('p');
+ box.className='entry';title.className='who';title.textContent=label;message.textContent=body;
+ box.append(title,message);el('thread').append(box);el('thread').scrollTop=el('thread').scrollHeight;
+}
+async function request(path,options){
+ const response=await fetch(path,options);const value=await response.json();
+ if(!response.ok)throw Error(value.error||'Anropet misslyckades.');return value;
+}
+async function loadModels(){
+ busy=true;controls();el('status').textContent='Hämtar modeller…';
+ try{
+ const {models}=await request('/models');const previous=el('model').value;el('model').replaceChildren();
+ for(const model of models)el('model').add(new Option(model,model));
+ if(models.includes(previous))el('model').value=previous;
+ else el('model').value=models.find(m=>/^qwen3:4b$/i.test(m))||models[0]||'';
+ el('status').textContent=models.length?'':'Ingen lokal modell hittades. Hämta en textmodell i Ollama och välj Hämta modeller.';
+ }catch(error){el('model').replaceChildren();el('status').textContent=error.message;}
+ finally{busy=false;controls();}
+}
+function reset(){
+ history=[];el('thread').replaceChildren();add('Bidragsassistenten','Redo');el('question').value='';
+ el('status').textContent='';controls();el('question').focus();
+}
+el('refresh').onclick=loadModels;el('reset').onclick=reset;
+document.querySelector('form').onsubmit=async event=>{
+ event.preventDefault();const question=el('question').value.trim();if(busy||!question||!el('model').value)return;
+ const next=[...history,{role:'user',content:question}];busy=true;controls();el('status').textContent='Modellen arbetar…';
+ try{
+ const data=await request('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:el('model').value,messages:next})});
+ history=[...next,{role:'assistant',content:data.answer}];add('Föreningen',question);add('Bidragsassistenten',data.answer);
+ el('question').value='';el('status').textContent=data.model+' · temperatur 0,2 · '+new Date().toLocaleString('sv-SE');
+ }catch(error){el('status').textContent=error.message;}
+ finally{busy=false;controls();el('question').focus();}
+};
+reset();loadModels();
+</script></html>
