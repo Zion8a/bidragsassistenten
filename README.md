@@ -1,7 +1,7 @@
 # Bidragsassistenten
 Ett svenskt QA-arbetsprov om en lokal AI-assistent för föreningar. Alla ärenden och regler är fiktiva. En förening ska kunna få veta om den uppfyller ett visst villkor, få en relevant följdfråga när uppgifter saknas och förstå när ett säkert besked saknar stöd.
 
-**Projektägare:** Johan Larsson. **Testobjekt:** Bidragsassistenten 0.1 med Ollama. **Startläge:** App och testdesign finns. Körning på Johans Windows-dator och bedömning av verkliga modellsvar återstår.
+**Projektägare:** Johan Larsson. **Testobjekt:** Bidragsassistenten 0.1 med Ollama. **Läge 7 december 2026:** Första passet genom tolv fall är genomfört med qwen3.5:4b. Resterande körningar och slutrapport återstår; se statusfilen för aktuellt läge.
 
 ## Hitta rätt
 
@@ -13,6 +13,7 @@ Ett svenskt QA-arbetsprov om en lokal AI-assistent för föreningar. Alla ärend
 | Starta appen i Windows | [Appens anvisningar](app/Las-mig.txt) och sedan Starta.cmd i samma mapp |
 | Se vilka regler assistenten faktiskt får | [Regelunderlag](app/Assistentunderlag.txt) |
 | Genomföra och bedöma körningarna | [Testbeskrivning](test/TESTBESKRIVNING.md) och [testprotokoll](test/Testprotokoll.csv) |
+| Automatisera omgång 2 och 3 | [Windows-guide och skript](test/automation/README.md) |
 | Skriva rapport eller lämna över arbetet | [Rapportmall](rapporter/RAPPORTMALL.md) och [projektstatus](projekt/STATUS.md) |
 
 ## Första körningen
