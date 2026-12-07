@@ -33,3 +33,7 @@
 - Claude Code v2.1.334 körde `test/automation/agent_api.py` mot appen på `127.0.0.1:49673` med qwen3.5:4b. Råfilen `test/korningsprotokoll/agent-r2-T01.csv` finns på Johans Windows-dator; Claude återgav frågan, tomt svar, feltexten och teknisk status i projektchatten. Råfilens sluttid är 14:59:33+01:00. Endast en fråga skickades i detta försök enligt Claudes körlogg; övriga fall kördes inte.
 - Appens feltext var ordagrant: ”Ollama svarar inte. Starta Ollama och försök igen. En långsam modell kan behöva längre tid.” Appens `/models` svarade före `/chat`, men det avgör inte varför genereringen misslyckades. Ingen R1-bedömning av modellen är möjlig. Utfall Blockerat; ingen ny sakavvikelse eller allvarlighetsgrad.
 - Lokal agentskriptetikett ändrades från Codex till Claude Code utan ändring av app, regler eller frågetext. Omgång 2 och 3 har därmed skilda körmetoder enligt tidigare metodbeslut.
+
+## Ollama-kontroll 7 december 2026 kl. 15:03
+- Claude körde `ollama list` och `ollama ps` utan nya testfall. `qwen3.5:4b` (ID d8b0f5e9760c) och `qwen3.5:9b` (ID 6488c96fa5fa) finns installerade. `ollama ps` visade qwen3.5:4b laddad med 3,1 GB, 100 % CPU, kontext 4096 och llamacpp-runner. Ollama svarade vid kontrollen. Utskriften visar inte varför det tidigare `/chat`-anropet misslyckades; en för långsam generering är en hypotes.
+- Ett eventuellt nytt T01-försök görs med en ny råfil och betecknas som ett tekniskt omförsök utanför 36-radersbaslinjen. T01/omgång 2 förblir Blockerat. Fler fall körs först efter att omförsöket bedömts.
