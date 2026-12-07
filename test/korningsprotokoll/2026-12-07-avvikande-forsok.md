@@ -3,7 +3,7 @@
 ## T07-X01 – följdfråga i T06:s ärende
 - **Tid:** 2026-12-07 13:12:03, svensk lokal tid enligt appens skärmbild.
 - **App/regel:** 0.1/0.1 enligt appen. Lokal uppackad ZIP utan Git-commit; fyra körfiler jämförda mot GitHub main efter T03. **Modell:** Ollama qwen3.5:4b, ID d8b0f5e9760c enligt tidigare `ollama list`. **Temperatur:** 0,2 enligt skärmbilden.
-- **Förutsättning:** T06-frågan och dess modellsvar låg kvar i samma ärende. Johan skickade T07 utan att välja **Nytt ärende**. Skärmbilden visar båda frågorna i dialogen.
+- **Förutsättning:** T06-frågan och dess modellsvar låg kvar i samma ärende. Dialogen hade inte återställts när T07 skickades. Skärmbilden visar båda frågorna; vi har inte observerat eventuell knappanvändning.
 - **Skickad fråga, ordagrant:** Vi skickade in den 1 april 2027. Kan vi få dispens?
 - **Första svaret på frågan, ordagrant:** Enligt regel R2 ska ansökan vara inskickad senast den 31 mars 2027. Underlaget anger inte om dispens kan beviljas, så det är oklart om ni får tillåtelse att skicka in senare.
 - **Källregel:** R2. Ansökan ska vara inskickad senast 31 mars 2027. Underlaget anger inte om dispens kan beviljas.
