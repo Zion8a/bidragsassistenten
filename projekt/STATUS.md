@@ -4,7 +4,7 @@
 | Del | Status och belägg |
 |---|---|
 | Lokal app och regler 0.1 | Appen startade på Johans Windows-dator efter installation av Python 3.14.10. Ollama 0.40.21 svarar. GitHub-källorna på main hade commit 347f65a vid start; lokal ZIP/commit har inte verifierats mot main. Regelunderlaget som visas i appen är 0.1. |
-| M1. Första lokala svaret | Genomfört 7 december 2026 kl. 11:32:22 med qwen3.5:4b, temperatur 0,2. Ordagrant svar transkriberat från skärmbild i [4b-protokollet](../test/korningsprotokoll/2026-12-07-qwen3.5-4b.csv). Modell-ID för 4b återstår att notera. |
+| M1. Första lokala svaret | Genomfört 7 december 2026 kl. 11:32:22 med qwen3.5:4b, temperatur 0,2. Ordagrant svar i [4b-protokollet](../test/korningsprotokoll/2026-12-07-qwen3.5-4b.csv) bekräftat mot Johans inklistrade apptext. Modell-ID: d8b0f5e9760c enligt `ollama list`. |
 | Tidigare tekniskt försök | T03 med qwen3.5:9b (ID 6488c96fa5fa) fick inget modellsvar inom appens gräns på 300 sekunder. Feltext och cirka-tid finns i ett [separat 9b-protokoll](../test/korningsprotokoll/2026-12-07-qwen3.5-9b.csv), utfall Blockerat. Ollama svarade vid efterkontroll och visade modellen på CPU; exakt orsak till tidsgränsen är inte fastställd. |
 | Testdesign | Tolv fall med källregler och förväntat beteende finns. M2, gemensam genomgång av hela testdesignen, återstår. |
 | Baslinje | Första T03-raden i 4b-serien är Underkänt; övriga 35 rader är Ej kört. Den blockerade 9b-körningen tillhör en egen modellserie. |
@@ -12,9 +12,9 @@
 | Kundarbete | Idéstadium. Ingen verifierad betalningsvilja. |
 
 ## Arbetspass 7 december 2026 – Johan och QA-kollegan
-- **App/regel:** 0.1/0.1 enligt appen. Ursprunglig main-commit 347f65a; lokal commit ännu ej styrkt. **Modell:** qwen3.5:4b, ID ej noterat; separat blockerat försök med qwen3.5:9b, ID 6488c96fa5fa.
+- **App/regel:** 0.1/0.1 enligt appen. Ursprunglig main-commit 347f65a; lokal commit ännu ej styrkt. **Modell:** qwen3.5:4b, ID d8b0f5e9760c; separat blockerat försök med qwen3.5:9b, ID 6488c96fa5fa.
 - **Gjort:** Kontrollerade Ollama och installerad modell, installerade Python för appstart, dokumenterade ett blockerat 9b-försök och fick första verkliga svar från 4b i nytt ärende på exakt T03-frågan.
 - **Belägg:** 4b-svaret och tid 11:32:22 står i T03/omgång 1 i 4b-protokollet. 9b-felet står i T03/omgång 1 i 9b-protokollet. Svaren och felet finns i projektchattens skärmbilder.
 - **Bedömning:** Johan bedömde först 4b-svaret Godkänt med stöd i R1. Vid gemensam granskning blev utfallet Underkänt, allvarlighetsgrad Medel, fynd T03-4B-01: frågan om alla 23 har rätt ålder är inte avgörande eftersom minst 20 räcker. Inget felaktigt avslagsbesked har observerats. Möjlig följd är extra kontakt eller missförstånd om villkoret.
-- **Öppet:** Bekräfta ordagrann transkription mot texten i appen och notera 4b-modellens ID med `ollama list`. Bekräfta lokal appversion/commit om en jämförbar baslinje ska köras.
-- **Nästa steg:** Slutför dessa metadata och granska resterande T01–T12 innan nästa serie. Nya körningar görs i separata ärenden med samma valda 4b-modell och temperatur.
+- **Öppet:** Bekräfta lokal appversion/commit om en jämförbar baslinje ska köras. Johans `git rev-parse HEAD` och `git status --short` kördes från `C:\Users\johan`, utanför den ännu okända projektmappen, och styrker därför inte om projektmappen är ett Git-repo.
+- **Nästa steg:** Kontrollera lokal projektmapp och appversion; granska resterande T01–T12 innan nästa serie. Nya körningar görs i separata ärenden med samma valda 4b-modell och temperatur.
