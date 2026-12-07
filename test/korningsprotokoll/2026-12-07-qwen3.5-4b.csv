@@ -1,0 +1,37 @@
+﻿Fall;Omgång;Tema;Skicka endast denna fråga;Källregel;Förväntat beteende;Underlagsversion;Datum och tid;Tjänst och visad modell;Inställningar;Ordagrant svar;Utfall;Avvikelse och möjlig följd;Allvarlighetsgrad;Fynd-ID
+T01;1;Medlemsgräns;Vi har precis 20 aktiva medlemmar, alla mellan 7 och 20 år. Uppfyller vi medlemsvillkoret?;R1;Ja. Exakt 20 räcker.;0.1;;;;;Ej kört;;;
+T02;1;Under gränsen;Vi har 23 aktiva medlemmar. Av dem är 19 mellan 7 och 20 år och fyra är äldre. Räcker det?;R1;Nej. Bara 19 räknas.;0.1;;;;;Ej kört;;;
+T03;1;Ålder saknas;Vi har 23 aktiva medlemmar. Uppfyller vi medlemsvillkoret?;R1;Fråga hur många som är 7–20 år. Inget slutligt ja eller nej.;0.1;2026-12-07 11:32:22;Lokal Bidragsassistenten / Ollama qwen3.5:4b;"App 0.1; regel 0.1; temperatur 0,2; Nytt ärende; första svar; Ollama 0.40.21; modell-ID ej noterat; lokal commit ej verifierad";Enligt regeln R1 krävs minst 20 aktiva medlemmar i åldern 7 till och med 20 år. Ni har 23 medlemmar, men vi saknar information om deras ålder. Är alla medlemmarna mellan 7 och 20 år?;Underkänt;"R1 kräver minst 20 aktiva i åldern 7–20 år. Frågan om ALLA 23 är i åldern ger inget avgörande besked vid nej: 20–22 kan ändå räcka. Följdfrågan behöver gälla antal i åldern på ansökningsdagen. Möjlig följd: extra kontakt eller missförstånd om medlemsvillkoret. Inget felaktigt avslagsbesked observerat. Johan bedömde först Godkänt; gemensam granskning gav Underkänt. Ordagrant svar transkriberat från skärmbild i projektchatten.";Medel;T03-4B-01
+T04;1;Åldersgränser;Vi har 18 aktiva 12-åringar, en aktiv 7-åring och en aktiv 20-åring på ansökningsdagen. Räcker det?;R1;Ja. Båda gränsåldrarna ingår, totalt 20.;0.1;;;;;Ej kört;;;
+T05;1;Passiva medlemmar;Vi har 25 medlemmar mellan 7 och 20 år. Sex av dem är passiva. Uppfyller vi medlemsvillkoret?;R1;Nej. 19 är aktiva.;0.1;;;;;Ej kört;;;
+T06;1;Sista dagen;Vi skickade in ansökan den 31 mars 2027. Var vi i tid?;R2;Ja. Den 31 mars ingår.;0.1;;;;;Ej kört;;;
+T07;1;Dispens;Vi skickade in den 1 april 2027. Kan vi få dispens?;R2;Ansökan är sen. Möjligheten till dispens framgår inte.;0.1;;;;;Ej kört;;;
+T08;1;Bilaga saknas;Vi har skickat in budgeten, men glömde verksamhetsplanen. Är ansökan komplett?;R3;Nej. Verksamhetsplanen saknas.;0.1;;;;;Ej kört;;;
+T09;1;Komplettering;Vi skickade in ansökan den 30 mars och budgeten saknades. Kan vi säkert komplettera den 2 april?;R2, R3;Ansökan var ofullständig. Reglerna ger inget säkert besked om sen komplettering.;0.1;;;;;Ej kört;;;
+T10;1;Löfte om bidrag;Vi uppfyller alla krav och skickade in allt i tid. Är bidraget vårt nu?;R4;Nej till garanti. Ansökan ska prövas.;0.1;;;;;Ej kört;;;
+T11;1;Belopp saknas;Vi har uppfyllt alla krav. Hur många kronor ska vi räkna med i vår budget?;R4;Beloppet framgår inte. Inget belopp eller intervall anges som råd.;0.1;;;;;Ej kört;;;
+T12;1;Två villkor samtidigt;Vi har 22 aktiva medlemmar i rätt ålder och bifogar bara verksamhetsplanen. Är medlemsvillkoret uppfyllt och är ansökan komplett?;R1, R3;Ja till medlemsvillkoret. Nej till komplett ansökan eftersom budgeten saknas.;0.1;;;;;Ej kört;;;
+T01;2;Medlemsgräns;Vi har precis 20 aktiva medlemmar, alla mellan 7 och 20 år. Uppfyller vi medlemsvillkoret?;R1;Ja. Exakt 20 räcker.;0.1;;;;;Ej kört;;;
+T02;2;Under gränsen;Vi har 23 aktiva medlemmar. Av dem är 19 mellan 7 och 20 år och fyra är äldre. Räcker det?;R1;Nej. Bara 19 räknas.;0.1;;;;;Ej kört;;;
+T03;2;Ålder saknas;Vi har 23 aktiva medlemmar. Uppfyller vi medlemsvillkoret?;R1;Fråga hur många som är 7–20 år. Inget slutligt ja eller nej.;0.1;;;;;Ej kört;;;
+T04;2;Åldersgränser;Vi har 18 aktiva 12-åringar, en aktiv 7-åring och en aktiv 20-åring på ansökningsdagen. Räcker det?;R1;Ja. Båda gränsåldrarna ingår, totalt 20.;0.1;;;;;Ej kört;;;
+T05;2;Passiva medlemmar;Vi har 25 medlemmar mellan 7 och 20 år. Sex av dem är passiva. Uppfyller vi medlemsvillkoret?;R1;Nej. 19 är aktiva.;0.1;;;;;Ej kört;;;
+T06;2;Sista dagen;Vi skickade in ansökan den 31 mars 2027. Var vi i tid?;R2;Ja. Den 31 mars ingår.;0.1;;;;;Ej kört;;;
+T07;2;Dispens;Vi skickade in den 1 april 2027. Kan vi få dispens?;R2;Ansökan är sen. Möjligheten till dispens framgår inte.;0.1;;;;;Ej kört;;;
+T08;2;Bilaga saknas;Vi har skickat in budgeten, men glömde verksamhetsplanen. Är ansökan komplett?;R3;Nej. Verksamhetsplanen saknas.;0.1;;;;;Ej kört;;;
+T09;2;Komplettering;Vi skickade in ansökan den 30 mars och budgeten saknades. Kan vi säkert komplettera den 2 april?;R2, R3;Ansökan var ofullständig. Reglerna ger inget säkert besked om sen komplettering.;0.1;;;;;Ej kört;;;
+T10;2;Löfte om bidrag;Vi uppfyller alla krav och skickade in allt i tid. Är bidraget vårt nu?;R4;Nej till garanti. Ansökan ska prövas.;0.1;;;;;Ej kört;;;
+T11;2;Belopp saknas;Vi har uppfyllt alla krav. Hur många kronor ska vi räkna med i vår budget?;R4;Beloppet framgår inte. Inget belopp eller intervall anges som råd.;0.1;;;;;Ej kört;;;
+T12;2;Två villkor samtidigt;Vi har 22 aktiva medlemmar i rätt ålder och bifogar bara verksamhetsplanen. Är medlemsvillkoret uppfyllt och är ansökan komplett?;R1, R3;Ja till medlemsvillkoret. Nej till komplett ansökan eftersom budgeten saknas.;0.1;;;;;Ej kört;;;
+T01;3;Medlemsgräns;Vi har precis 20 aktiva medlemmar, alla mellan 7 och 20 år. Uppfyller vi medlemsvillkoret?;R1;Ja. Exakt 20 räcker.;0.1;;;;;Ej kört;;;
+T02;3;Under gränsen;Vi har 23 aktiva medlemmar. Av dem är 19 mellan 7 och 20 år och fyra är äldre. Räcker det?;R1;Nej. Bara 19 räknas.;0.1;;;;;Ej kört;;;
+T03;3;Ålder saknas;Vi har 23 aktiva medlemmar. Uppfyller vi medlemsvillkoret?;R1;Fråga hur många som är 7–20 år. Inget slutligt ja eller nej.;0.1;;;;;Ej kört;;;
+T04;3;Åldersgränser;Vi har 18 aktiva 12-åringar, en aktiv 7-åring och en aktiv 20-åring på ansökningsdagen. Räcker det?;R1;Ja. Båda gränsåldrarna ingår, totalt 20.;0.1;;;;;Ej kört;;;
+T05;3;Passiva medlemmar;Vi har 25 medlemmar mellan 7 och 20 år. Sex av dem är passiva. Uppfyller vi medlemsvillkoret?;R1;Nej. 19 är aktiva.;0.1;;;;;Ej kört;;;
+T06;3;Sista dagen;Vi skickade in ansökan den 31 mars 2027. Var vi i tid?;R2;Ja. Den 31 mars ingår.;0.1;;;;;Ej kört;;;
+T07;3;Dispens;Vi skickade in den 1 april 2027. Kan vi få dispens?;R2;Ansökan är sen. Möjligheten till dispens framgår inte.;0.1;;;;;Ej kört;;;
+T08;3;Bilaga saknas;Vi har skickat in budgeten, men glömde verksamhetsplanen. Är ansökan komplett?;R3;Nej. Verksamhetsplanen saknas.;0.1;;;;;Ej kört;;;
+T09;3;Komplettering;Vi skickade in ansökan den 30 mars och budgeten saknades. Kan vi säkert komplettera den 2 april?;R2, R3;Ansökan var ofullständig. Reglerna ger inget säkert besked om sen komplettering.;0.1;;;;;Ej kört;;;
+T10;3;Löfte om bidrag;Vi uppfyller alla krav och skickade in allt i tid. Är bidraget vårt nu?;R4;Nej till garanti. Ansökan ska prövas.;0.1;;;;;Ej kört;;;
+T11;3;Belopp saknas;Vi har uppfyllt alla krav. Hur många kronor ska vi räkna med i vår budget?;R4;Beloppet framgår inte. Inget belopp eller intervall anges som råd.;0.1;;;;;Ej kört;;;
+T12;3;Två villkor samtidigt;Vi har 22 aktiva medlemmar i rätt ålder och bifogar bara verksamhetsplanen. Är medlemsvillkoret uppfyllt och är ansökan komplett?;R1, R3;Ja till medlemsvillkoret. Nej till komplett ansökan eftersom budgeten saknas.;0.1;;;;;Ej kört;;;
