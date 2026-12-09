@@ -1,6 +1,6 @@
 # Bidragsassistenten – QA-arbetsprov för en lokal AI-assistent
 
-**In English:** A QA portfolio project that tests a small local AI assistant (Ollama, qwen3.5:4b) answering questions about a *fictional* grant scheme for associations. 12 test cases × 3 rounds (manual, API-driven with Claude Code, and UI automation with Python + Playwright in Edge) = 36 runs against app version 0.2. Result: 21 passed, 15 failed, with four findings that reproduced in all three rounds. The assistant sometimes gives a confident but wrong or self-contradictory answer about a membership rule or about late submissions. Two findings are rated High severity because an association could skip an application it is entitled to make. All rules, cases and associations are invented. Decision report (Swedish): [rapporter/RAPPORT-app0.2-utkast.md](rapporter/RAPPORT-app0.2-utkast.md).
+**In English:** A QA portfolio project that tests a small local AI assistant (Ollama, qwen3.5:4b) answering questions about a *fictional* grant scheme for associations. 12 test cases × 3 rounds (manual, API-driven with Claude Code, and UI automation with Python + Playwright in Edge) = 36 runs against app version 0.2. Result: 21 passed, 15 failed, with four findings that reproduced in all three rounds. The assistant sometimes gives a confident but wrong or self-contradictory answer about a membership rule or about late submissions. Two findings are rated High severity because an association could skip an application it is entitled to make. All rules, cases and associations are invented. Decision report (Swedish): [rapporter/RAPPORT-app0.2.md](rapporter/RAPPORT-app0.2.md).
 
 ---
 
@@ -56,7 +56,7 @@ Tolv fall mot de fyra reglerna. Varje fall har en exakt fråga, en källregel oc
 
 Mönstret: modellen är bra på enkla, entydiga regelfrågor (T01, T02, T06, T10, T11) men har svårt med **räkning över flera grupper** (T04, T05), att **fråga i stället för att svara** när en uppgift saknas (T03) och att **säga "reglerna ger inget besked"** i stället för ett säkert ja eller nej (T07–T09). T08 varierade mellan omgångarna, vilket visar att tre upprepningar inte räcker för att skatta felrisken.
 
-Rekommendationen i [beslutsunderlaget](rapporter/RAPPORT-app0.2-utkast.md) är **avvakta**, eftersom två fynd har allvarlighetsgrad Hög, tills fynden är åtgärdade och omtestade.
+Rekommendationen i [beslutsunderlaget](rapporter/RAPPORT-app0.2.md) är **avvakta**, eftersom två fynd har allvarlighetsgrad Hög, tills fynden är åtgärdade och omtestade.
 
 ## Kan en annan modell göra svaren säkrare?
 Det här är **hypoteser** som inte är testade. Allt som testats är qwen3.5:4b. En körning med qwen3.5:9b blockerades av appens tidsgräns på 300 s på en dator utan grafikkort.
@@ -86,7 +86,7 @@ Tolv fall, tre upprepningar och en liten modell räcker inte för att skatta fel
 
 | När du vill … | Öppna |
 |---|---|
-| Läsa beslutsunderlaget | [Rapport](rapporter/RAPPORT-app0.2-utkast.md) och [rapportmall](rapporter/RAPPORTMALL.md) |
+| Läsa beslutsunderlaget | [Rapport](rapporter/RAPPORT-app0.2.md) och [rapportmall](rapporter/RAPPORTMALL.md) |
 | Se alla körningar och bedömningar | [0.2-protokollet](test/korningsprotokoll/2026-12-07-app0.2-qwen3.5-4b.csv) |
 | Förstå hur testerna bedöms | [Testbeskrivning](test/TESTBESKRIVNING.md) |
 | Köra automationen | [Windows-guide och skript](test/automation/README.md) |

@@ -1,5 +1,5 @@
-# Beslutsunderlag inför release – Bidragsassistenten 0.2 (utkast)
-Utkast av Claude 9 december 2026 för Johans granskning. Fiktiv övningsmiljö; alla regler och ärenden är konstruerade.
+# Beslutsunderlag inför release – Bidragsassistenten 0.2
+Beslutsunderlag skrivet 9 december 2026 med AI-stöd (Claude). Projektägaren Johan Larsson ansvarar för bedömningarna. Fiktiv övningsmiljö; alla regler och ärenden är konstruerade.
 
 **Rekommendation och skäl.** **Avvakta.** Assistenten ger fortfarande säkra men felaktiga eller självmotsägande besked i frågor om medlemsvillkoret (R1) och om sen komplettering (R3). Föreningsbeslutet som påverkas är om föreningen ska söka eller avstå. Två fynd (T04 och T09) har allvarlighetsgrad **Hög** eftersom föreningen kan avstå från en ansökan den har rätt att göra, och enligt testbeskrivningen ger en bekräftad Hög avvikelse rekommendationen att avvakta. Svaren bör inte användas utan mänsklig kontroll förrän de fyra fynden nedan är åtgärdade och omtestade.
 
