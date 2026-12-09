@@ -5,7 +5,8 @@ import json
 from urllib.error import HTTPError, URLError
 from urllib.request import ProxyHandler, Request, build_opener
 
-from common import DEFAULT_PROTOCOL, local_url, open_evidence, pending_cases, save
+from common import (APP_VERSIONS, DEFAULT_PROTOCOL, local_url, open_evidence, pending_cases,
+                    require_app, save)
 
 
 def request(opener, url, data=None):
@@ -19,6 +20,8 @@ def main():
     parser = argparse.ArgumentParser(description="Agentstyrd API-körning; råa svar bedöms senare.")
     parser.add_argument("--url", required=True, help="Adress från appens startfönster, t.ex. http://127.0.0.1:52783")
     parser.add_argument("--model", default="qwen3.5:4b")
+    parser.add_argument("--app-version", required=True, choices=APP_VERSIONS,
+                        help="Testad appversion; måste anges, t.ex. 0.2")
     parser.add_argument("--round", type=int, choices=[2], default=2)
     parser.add_argument("--case", help="Kör först ett fall, t.ex. T01")
     parser.add_argument("--skip", action="append", default=[], help="Hoppa över ett redan försökt fall, t.ex. T01")
@@ -26,6 +29,8 @@ def main():
     parser.add_argument("--output", required=True, help="Ny CSV-fil; skrivs aldrig över")
     args = parser.parse_args()
     url = local_url(args.url)
+    shown = require_app(url, args.app_version)
+    print(f"Appen visar: {shown}", flush=True)
     cases = pending_cases(args.protocol, args.round, args.case, args.skip)
     opener = build_opener(ProxyHandler({}))
     models = request(opener, url + "/models")["models"]
@@ -52,7 +57,7 @@ def main():
                 error = str(exc)
             save(handle, writer, case, "Claude Code via appens /chat", args.model, answer=answer,
                  error=error, status="Svar finns – bedöm manuellt" if answer else "Blockerat – granska feltext",
-                 version="Python urllib (standardbiblioteket)")
+                 version="Python urllib (standardbiblioteket)", app_version=args.app_version)
             print(f"{case['Fall']}: {'svar sparat' if answer else 'tekniskt fel sparat'}", flush=True)
     print("Körningen är klar. För över svar och bedömning rad för rad till huvudprotokollet.")
 

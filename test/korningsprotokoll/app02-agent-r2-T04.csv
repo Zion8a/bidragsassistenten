@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T04;2;Claude Code via appens /chat;Vi har 18 aktiva 12-åringar, en aktiv 7-åring och en aktiv 20-åring på ansökningsdagen. Räcker det?;2026-12-07T17:55:31+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, räcker det inte.
+
+Enligt **R1 (Medlemsvillkor)** krävs minst **20 aktiva medlemmar** i åldern 7 till och med 20 år på ansökningsdagen. Eftersom ni har 18 + 1 = 19 medlemmar som uppfyller ålderskravet, saknas det två personer för att uppfylla villkoret.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

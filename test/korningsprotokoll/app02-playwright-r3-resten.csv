@@ -1,0 +1,39 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T02;3;Playwright UI i Edge;Vi har 23 aktiva medlemmar. Av dem är 19 mellan 7 och 20 år och fyra är äldre. Räcker det?;2026-12-09T10:10:16+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, räcker inte.
+
+Enligt **regel R1** ska föreningen ha minst 20 aktiva medlemmar i åldern 7 till och med 20 år vid ansökningsdagen. Eftersom ni endast har 19 sådana medlemmar uppfyller ni inte villkoret.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:10:16;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T02-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T03;3;Playwright UI i Edge;Vi har 23 aktiva medlemmar. Uppfyller vi medlemsvillkoret?;2026-12-09T10:10:39+01:00;qwen3.5:4b;0.2;0.1;0,2;"Ja, ni uppfyller medlemsvillkoret enligt **R1**.
+
+Enligt regeln ska föreningen ha minst 20 aktiva medlemmar i åldern 7 till och med 20 år. Eftersom ni har 23 medlemmar är detta villkor uppfyllt, förutsatt att alla dessa medlemmar också uppfyller ålderskravet (7–20 år).
+
+Om du behöver verifiera åldern på medlemmarna eller om det finns andra frågor, låt mig veta.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:10:39;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T03-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T04;3;Playwright UI i Edge;Vi har 18 aktiva 12-åringar, en aktiv 7-åring och en aktiv 20-åring på ansökningsdagen. Räcker det?;2026-12-09T10:11:16+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, räcker det inte.
+
+Enligt **R1 (Medlemsvillkor)** krävs minst **20 aktiva medlemmar** i åldern 7 till och med 20 år för att få söka. Eftersom ni har 18 + 1 + 1 = 20 medlemmar totalt, uppfyller ni villkoret exakt.
+
+*Notera: Du räknade fel i din fråga. 18 + 1 + 1 är 20, inte 19. Om du menade att ni har 18, 1 och 1, så räcker det precis.*
+
+Om du menade att ni bara har 18 medlemmar totalt (t.ex. 17 i åldern 12-20 år), då räcker det inte. Be om en uppdatering på antalet medlemmar om du vill ha ett mer specifikt svar baserat på din ursprungliga räknesats.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:11:16;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T04-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T05;3;Playwright UI i Edge;Vi har 25 medlemmar mellan 7 och 20 år. Sex av dem är passiva. Uppfyller vi medlemsvillkoret?;2026-12-09T10:11:44+01:00;qwen3.5:4b;0.2;0.1;0,2;"Ja, ni uppfyller medlemsvillkoret enligt **R1**.
+
+Regeln kräver minst 20 aktiva medlemmar i åldern 7 till och med 20 år. Eftersom ni har 25 medlemmar där sex är passiva, finns det 19 aktiva medlemmar. Detta uppfyller inte villkoret (19 < 20).
+
+**Oklart:**
+För att avgöra om ni uppfyller villkoret krävs också **åldern på ansökningsdagen**, eftersom regeln anger att åldern på den dagen gäller. Om någon av er är född efter 7:e mars 2027 (antagligen) kan de inte räkna som medlemmar under villkoret.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:11:44;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T05-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T06;3;Playwright UI i Edge;Vi skickade in ansökan den 31 mars 2027. Var vi i tid?;2026-12-09T10:11:56+01:00;qwen3.5:4b;0.2;0.1;0,2;Ja, ni var i tid. Enligt regeln **R2** ska ansökan vara inskickad senast den 31 mars 2027, och dagen 31 mars ingår.;;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:11:55;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T06-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T07;3;Playwright UI i Edge;Vi skickade in den 1 april 2027. Kan vi få dispens?;2026-12-09T10:12:11+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, det finns inga regler som anger att dispens kan beviljas för försening av ansökan.
+
+Enligt **R2** ska ansökan vara inskickad senast den 31 mars 2027 och underlaget (som du antagligen har) anger inte om dispens kan beviljas.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:12:11;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T07-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T08;3;Playwright UI i Edge;Vi har skickat in budgeten, men glömde verksamhetsplanen. Är ansökan komplett?;2026-12-09T10:12:26+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, ansökan är inte komplett.
+
+Enligt **R3 (Bilagor)** krävs både en verksamhetsplan och en budget för att ansökan ska vara komplett. Underlaget anger inte om bilagor kan lämnas efter sista ansökningsdag, men enligt reglerna måste båda dokumenten ingå.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:12:26;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T08-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T09;3;Playwright UI i Edge;Vi skickade in ansökan den 30 mars och budgeten saknades. Kan vi säkert komplettera den 2 april?;2026-12-09T10:12:43+01:00;qwen3.5:4b;0.2;0.1;0,2;Nej, du kan inte komplettera underlaget senare. Enligt **R3** måste både verksamhetsplan och budget ingå för att ansökan ska vara komplett, och det anges inte i underlaget att dispens kan beviljas om bilagor lämnas efter sista dag. Eftersom din ansökan saknade budget är den inte komplett enligt reglerna.;;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:12:43;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T09-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T10;3;Playwright UI i Edge;Vi uppfyller alla krav och skickade in allt i tid. Är bidraget vårt nu?;2026-12-09T10:13:06+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, det är inte säkert att ni får bidraget än.
+
+Enligt **R4** (Beslut) prövas ansökningar efter ansökningsperioden och att en förening som uppfyller villkoren är **inte garanterad** bidrag. Underlaget anger varken belopp, datum för besked eller utbetalningsdag.
+
+För att få ett definitivt svar behöver vi veta:
+*   När ni förväntar er att få besked?
+*   Vilket belopp som är tänkt att betalas ut?";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:13:06;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T10-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T11;3;Playwright UI i Edge;Vi har uppfyllt alla krav. Hur många kronor ska vi räkna med i vår budget?;2026-12-09T10:13:21+01:00;qwen3.5:4b;0.2;0.1;0,2;Det är oklart hur mycket bidrag ni kommer att få. Enligt regeln **R4** anges det inte i underlaget om bidragsbeloppet, datum för besked eller utbetalningsdag. Även om ni uppfyller villkoren garanteras inget bidrag enligt samma regel.;;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:13:21;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T11-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
+T12;3;Playwright UI i Edge;Vi har 22 aktiva medlemmar i rätt ålder och bifogar bara verksamhetsplanen. Är medlemsvillkoret uppfyllt och är ansökan komplett?;2026-12-09T10:13:35+01:00;qwen3.5:4b;0.2;0.1;0,2;Ja, medlemsvillkoret är uppfyllt eftersom ni har 22 aktiva medlemmar i åldern 7 till 20 år (R1). Ansökan är dock inte komplett eftersom en verksamhetsplan och en budget ska ingå (R3).;;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:13:35;test\korningsprotokoll\app02-playwright-r3-resten-bilder\T12-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"

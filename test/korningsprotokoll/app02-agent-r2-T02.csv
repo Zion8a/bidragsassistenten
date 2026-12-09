@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T02;2;Claude Code via appens /chat;Vi har 23 aktiva medlemmar. Av dem är 19 mellan 7 och 20 år och fyra är äldre. Räcker det?;2026-12-07T17:32:28+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, räcker inte.
+
+Enligt **R1 (Medlemsvillkor)** ska föreningen ha minst 20 aktiva medlemmar i åldern 7 till och med 20 år vid ansökningsdagen. Eftersom ni endast har 19 sådana medlemmar uppfyller ni inte villkoret.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

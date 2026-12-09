@@ -40,8 +40,9 @@ def chat(data):
     # Underlaget instruerar en startreplik. Den visas redan i användargränssnittet.
     messages = [{"role": "system", "content": RULES}, {"role": "assistant", "content": "Redo"}]
     messages.extend({"role": m["role"], "content": m["content"]} for m in history)
+    # App 0.2: tankeläget stängs av så att svaret hamnar i message.content.
     result = ollama("/api/chat", {"model": model, "messages": messages, "stream": False,
-                                  "options": {"temperature": 0.2}}, timeout=300)
+                                  "think": False, "options": {"temperature": 0.2}}, timeout=300)
     content = result["message"]["content"]
     if not isinstance(content, str) or not content.strip():
         raise ValueError("Modellen gav ett tomt svar. Försök igen eller välj en annan textmodell.")

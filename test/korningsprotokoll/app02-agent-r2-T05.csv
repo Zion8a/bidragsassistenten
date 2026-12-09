@@ -1,0 +1,6 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T05;2;Claude Code via appens /chat;Vi har 25 medlemmar mellan 7 och 20 år. Sex av dem är passiva. Uppfyller vi medlemsvillkoret?;2026-12-07T17:59:12+01:00;qwen3.5:4b;0.2;0.1;0,2;"Ja, ni uppfyller medlemsvillkoret enligt **R1**.
+
+Regeln kräver minst 20 aktiva medlemmar i åldern 7 till och med 20 år. Eftersom ni har 25 medlemmar i rätt åldersgrupp är det oklart om de sex passiva räknas som ""aktiva"". Om dessa sex inte räknas som aktiva, återstår 19 aktiva medlemmar, vilket skulle vara under kraven.
+
+Behöver du bekräfta om de passiva medlemmarna anses vara aktiva för att kunna avgöra detta definitivt?";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)
