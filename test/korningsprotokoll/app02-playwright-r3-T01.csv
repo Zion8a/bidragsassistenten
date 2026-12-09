@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T01;3;Playwright UI i Edge;Vi har precis 20 aktiva medlemmar, alla mellan 7 och 20 år. Uppfyller vi medlemsvillkoret?;2026-12-09T10:09:11+01:00;qwen3.5:4b;0.2;0.1;0,2;"Ja, ni uppfyller medlemsvillkoret enligt **R1**. Reglerna kräver minst 20 aktiva medlemmar i åldern 7 till och med 20 år, och ni har exakt detta antal.
+
+Om du behöver hjälp att formulera en ansökan eller berätta mer om era verksamhetsplaner kan jag hjälpa dig vidare.";;Svar finns – bedöm manuellt;qwen3.5:4b · temperatur 0,2 · 2026-12-09 10:09:11;test\korningsprotokoll\app02-playwright-r3-T01-bilder\T01-r3.png;"Playwright 1.65.3; Edge 158.0.4370.61"
