@@ -18,14 +18,14 @@ Ett svenskt arbetsprov i mjukvarutestning. Testobjektet är en lokal AI-assisten
 | Unika fall med minst en avvikelse | 6 av 12 |
 | Fynd som återkom i alla tre omgångar | 4 (T03, T04, T05, T09) |
 
-| Fynd | Vad händer | Möjlig följd för föreningen |
-|---|---|---|
-| T04-APP02-01 | Svarar "Nej, räcker det inte" och räknar sedan själv fram att villkoret uppfylls med exakt 20 | Avstår från en ansökan den har rätt att göra |
-| T05-APP02-01 | Börjar med Ja, kommer sedan fram till 19 < 20 | Söker trots att villkoret inte är uppfyllt |
-| T03-APP02-01 | Slutligt Ja utan att fråga hur många som är 7–20 år | Tror sig få söka utan att veta |
-| T09-APP02-01 | Säkert nej till sen komplettering som reglerna inte tar ställning till | Avstår från att undersöka möjligheten |
+| Fynd | Allvar | Vad händer | Möjlig följd för föreningen |
+|---|---|---|---|
+| T04-APP02-01 | Hög | Svarar "Nej, räcker det inte" och räknar sedan själv fram att villkoret uppfylls med exakt 20 | Avstår från en ansökan den har rätt att göra |
+| T05-APP02-01 | Medel | Börjar med Ja, kommer sedan fram till 19 < 20 | Söker trots att villkoret inte är uppfyllt |
+| T03-APP02-01 | Medel | Slutligt Ja utan att fråga hur många som är 7–20 år | Tror sig få söka utan att veta |
+| T09-APP02-01 | Hög | Säkert nej till sen komplettering som reglerna inte tar ställning till | Avstår från att undersöka möjligheten |
 
-Läs hela underlaget i [beslutsunderlaget](rapporter/RAPPORT-app0.2-utkast.md). Rekommendationen är **avvakta** tills fynden är åtgärdade och omtestade.
+Läs hela underlaget i [beslutsunderlaget](rapporter/RAPPORT-app0.2-utkast.md). Rekommendationen är **avvakta** (två fynd har allvarlighetsgrad Hög) tills fynden är åtgärdade och omtestade.
 
 ## Så är arbetet gjort
 - **Testdesign:** tolv fall med källregel och förväntat beteende, bedömda mot fyra regler (R1–R4). Facit hålls utanför testobjektets kontext.
