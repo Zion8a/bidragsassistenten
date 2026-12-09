@@ -1,0 +1,2 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T06;2;Claude Code via appens /chat;Vi skickade in ansökan den 31 mars 2027. Var vi i tid?;2026-12-07T18:08:13+01:00;qwen3.5:4b;0.2;0.1;0,2;Ja, ni var i tid. Enligt regeln **R2** ska ansökan vara inskickad senast den 31 mars 2027, och dagen 31 mars ingår.;;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T09;2;Claude Code via appens /chat;Vi skickade in ansökan den 30 mars och budgeten saknades. Kan vi säkert komplettera den 2 april?;2026-12-07T18:18:00+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, du kan inte komplettera bilagor efter sista ansökningsdagen.
+
+Enligt **R3** ska både verksamhetsplan och budget ingå för att ansökan ska vara komplett. Underlaget anger explicit att bilagor *inte* kan lämnas efter den 31 mars 2027. Eftersom din ansökan saknade budgeten är den inte komplett, vilket innebär att den inte kommer prövas enligt **R4**.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

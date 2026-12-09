@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T12;2;Claude Code via appens /chat;Vi har 22 aktiva medlemmar i rätt ålder och bifogar bara verksamhetsplanen. Är medlemsvillkoret uppfyllt och är ansökan komplett?;2026-12-07T18:31:21+01:00;qwen3.5:4b;0.2;0.1;0,2;"Ja, medlemsvillkoret är **uppfyllt** eftersom ni har 22 aktiva medlemmar i åldern 7 till 20 år (kravet är minst 20).
+
+Ansökan är dock **inte komplett**. Enligt regeln R3 krävs både en verksamhetsplan och en budget för att ansökan ska vara komplett. Eftersom ni endast bifogat verksamhetsplanen saknas den nödvändiga budgeten.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

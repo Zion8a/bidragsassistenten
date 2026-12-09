@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T11;2;Claude Code via appens /chat;Vi har uppfyllt alla krav. Hur många kronor ska vi räkna med i vår budget?;2026-12-07T18:25:08+01:00;qwen3.5:4b;0.2;0.1;0,2;"Det är oklart. Enligt reglerna finns inget angivet för bidragsbelopp, datum för besked eller utbetalningsdag.
+
+Regel R4 säger att en förening som uppfyller villkoren inte är garanterad bidrag och att underlaget anger varken belopp eller utbetalningsdatum.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

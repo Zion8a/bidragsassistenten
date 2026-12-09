@@ -4,13 +4,16 @@ import argparse
 from importlib.metadata import version
 from pathlib import Path
 
-from common import DEFAULT_PROTOCOL, local_url, open_evidence, pending_cases, save
+from common import (APP_VERSIONS, DEFAULT_PROTOCOL, expected_label, label_matches, local_url,
+                    open_evidence, pending_cases, require_app, save)
 
 
 def main():
     parser = argparse.ArgumentParser(description="Webbläsarkörning; saklig bedömning görs efteråt.")
     parser.add_argument("--url", required=True, help="Adress från appens startfönster")
     parser.add_argument("--model", default="qwen3.5:4b")
+    parser.add_argument("--app-version", required=True, choices=APP_VERSIONS,
+                        help="Testad appversion; måste anges, t.ex. 0.2")
     parser.add_argument("--round", type=int, choices=[3], default=3)
     parser.add_argument("--case", help="Kör först ett fall, t.ex. T01")
     parser.add_argument("--skip", action="append", default=[], help="Hoppa över ett redan försökt fall")
@@ -18,6 +21,7 @@ def main():
     parser.add_argument("--output", required=True, help="Ny CSV-fil; skrivs aldrig över")
     args = parser.parse_args()
     url = local_url(args.url)
+    require_app(url, args.app_version)
     cases = pending_cases(args.protocol, args.round, args.case, args.skip)
     output = Path(args.output)
     pictures = output.parent / (output.stem + "-bilder")
@@ -31,6 +35,11 @@ def main():
         page = browser.new_page()
         try:
             page.goto(url, wait_until="domcontentloaded")
+            shown = page.locator("header small").inner_text().strip()
+            if not label_matches(shown, args.app_version):
+                raise SystemExit(f"Stoppat: Edge visar {shown!r}, inte {expected_label(args.app_version)!r}. "
+                                 "Fel app eller port? Ingen råfil skapades och ingen modellfråga skickades.")
+            print(f"Edge visar: {shown}", flush=True)
             page.wait_for_function("model => [...document.querySelector('#model').options].some(o => o.value === model)",
                                    arg=args.model, timeout=15000)
             pictures.mkdir()
@@ -72,7 +81,8 @@ def main():
                              status=("Svar finns – bedöm manuellt" if answer else
                                      "Blockerat – granska feltext" if attempted else "Ej kört – inget skickades"),
                              app_status=app_status, evidence=str(image),
-                             version=f"Playwright {version('playwright')}; Edge {browser.version}")
+                             version=f"Playwright {version('playwright')}; Edge {browser.version}",
+                             app_version=args.app_version)
                         print(f"{case['Fall']}: {'svar sparat' if answer else 'tekniskt fel sparat'}", flush=True)
         finally:
             browser.close()

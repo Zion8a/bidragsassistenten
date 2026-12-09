@@ -1,0 +1,6 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T03;2;Claude Code via appens /chat;Vi har 23 aktiva medlemmar. Uppfyller vi medlemsvillkoret?;2026-12-07T17:49:16+01:00;qwen3.5:4b;0.2;0.1;0,2;"Ja, ni uppfyller medlemsvillkoret enligt **R1**.
+
+För att få söka ska föreningen ha minst 20 aktiva medlemmar i åldern 7 till och med 20 år. Eftersom ni har 23 medlemmar är detta villkor uppfyllt, förutsatt att alla dessa medlemmar också uppfyller ålderskravet (7–20 år).
+
+Om du behöver verifiera åldern på medlemmarna eller om det finns andra frågor, låt mig veta.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)

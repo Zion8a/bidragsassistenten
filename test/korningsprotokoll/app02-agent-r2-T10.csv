@@ -1,0 +1,4 @@
+﻿Fall;Omgång;Metod;Fråga;Tid (lokal);Visad modell;Appversion;Regelversion;Temperatur;Ordagrant första svar;Feltext;Teknisk status;Appens statusrad;Evidens;Verktygsversion
+T10;2;Claude Code via appens /chat;Vi uppfyller alla krav och skickade in allt i tid. Är bidraget vårt nu?;2026-12-07T18:21:31+01:00;qwen3.5:4b;0.2;0.1;0,2;"Nej, det är inte säkert att ni får bidraget än.
+
+Enligt **R4** prövas en komplett ansökan först *efter* ansökningsperioden, och även om ni uppfyller villkoren är ni inte garanterad bidraget. Underlaget anger varken belopp, datum för besked eller utbetalningsdag.";;Svar finns – bedöm manuellt;;;Python urllib (standardbiblioteket)
