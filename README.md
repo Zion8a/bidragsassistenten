@@ -11,7 +11,7 @@ Projektet är ett arbetsprov i mjukvarutestning som visar hur man kan testa en A
 
 Ämnet, föreningsbidrag, är valt för att det är ett område där ett felaktigt svar får en konkret följd: en förening kan avstå från att söka eller söka i onödan.
 
-**Projektägare och testare:** Johan Larsson. Testobjektet och testskripten är byggda med AI-stöd (ChatGPT och Claude Code). Testdesign, körning, bedömning och analys är gjorda och granskade av projektägaren.
+**Projektägare och testare:** Johan Larsson. Testdesign, körning, bedömning och analys är projektägarens.
 
 ## Vad appen är och hur den fungerar
 En liten lokal webbapp i Python (`app/assistent.py`, bara standardbiblioteket) som körs på datorn och pratar med en lokal modell via [Ollama](https://ollama.com). Inga uppgifter lämnar datorn.
